@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;self&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27; data:; font-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; connect-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
+  <title>Interactive Content-Security-Policy (CSP) Builder &amp; Risk Auditor (Zero-Upload) — CSP &amp; Security Studio</title>
+  <meta name="description" content="Design strict Content-Security-Policy headers visually with directive risk linting and instant Nginx, Cloudflare Pages, Vercel, Apache, and HTML meta tag exports 100% locally.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://allengoldon.github.io/csp-security-headers-studio/tools/csp-policy-builder/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icon.svg">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Interactive Content-Security-Policy (CSP) Builder & Risk Auditor (Zero-Upload)", "url": "https://allengoldon.github.io/csp-security-headers-studio/tools/csp-policy-builder/", "applicationCategory": "SecurityApplication", "operatingSystem": "Any", "description": "Design strict Content-Security-Policy headers visually with directive risk linting and instant Nginx, Cloudflare Pages, Vercel, Apache, and HTML meta tag exports 100% locally.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body data-tool-page="csp">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../../" class="brand">
+        <img src="../../assets/icon.svg" alt="DevPulse CSP &amp; Security Headers Studio icon">
+        <span>CSP &amp; Security Studio</span>
+        <span class="brand-badge">connect-src 'none'</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="../../">Security Studio</a>
+        <a href="./" class="active">CSP Builder</a>
+        <a href="../http-headers-grader/">Header Grader</a>
+        <a href="../security-txt-ai-policy/">security.txt &amp; AI Policy</a>
+        <a href="../../about/">About</a>
+        <a href="../../privacy/">Privacy</a>
+        <a href="../../contact/">Contact</a>
+        <button id="themeToggleBtn" class="btn btn-sm" type="button">Dark Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+  <section class="hero">
+    <h1>Interactive Content-Security-Policy (CSP) Builder &amp; Risk Auditor</h1>
+    <p>Configure CSP Level 3 directives or load a hardened preset below to inspect XSS/clickjacking risks and export production configs for Nginx, Cloudflare, Vercel, and Apache.</p>
+  </section>
+  <section id="securityWorkbench" class="card" data-default-tab="csp" aria-label="Interactive CSP Policy Builder, HTTP Security Header Grader, security.txt and AI robots.txt Studio">
+    <div class="mode-tabs" role="tablist" aria-label="Security Studio Modules">
+      <button id="modeTabCsp" class="btn active" type="button">1. CSP Policy Builder &amp; Linter</button>
+      <button id="modeTabGrader" class="btn" type="button">2. HTTP Security Header Grader (A+-F)</button>
+      <button id="modeTabPolicies" class="btn" type="button">3. RFC 9116 security.txt &amp; AI robots.txt</button>
+    </div>
+
+    <!-- Panel 1: CSP Policy Builder & Linter -->
+    <div id="panelCsp">
+      <div class="toolbar-row">
+        <div class="btn-group" role="group" aria-label="CSP Presets">
+          <span class="muted-small">Presets:</span>
+          <button id="cspPresetStrictBtn" class="btn btn-sm" type="button">Zero-Upload Static (connect-src 'none')</button>
+          <button id="cspPresetSpaBtn" class="btn btn-sm" type="button">Modern SPA + API</button>
+          <button id="cspPresetStripeBtn" class="btn btn-sm" type="button">SaaS + Stripe</button>
+          <button id="cspPresetReportBtn" class="btn btn-sm" type="button">Report-Only Rollout</button>
+        </div>
+        <div class="btn-group">
+          <span id="cspGradePill" class="pill pill-success">Grade A+</span>
+          <span class="pill">Score: <strong id="cspScoreValue">100 / 100</strong></span>
+        </div>
+      </div>
+
+      <div class="options-bar">
+        <label><input id="cspReportOnlyCheckbox" type="checkbox"> Use <code>Content-Security-Policy-Report-Only</code></label>
+        <label><input id="cspUpgradeInsecure" type="checkbox" checked> Include <code>upgrade-insecure-requests</code></label>
+      </div>
+
+      <div class="editor-header">
+        <label class="editor-label" for="cspRawStringInput">Paste Existing CSP String to Import / Inspect</label>
+        <button id="cspImportRawBtn" class="btn btn-primary btn-sm" type="button">Parse into Visual Directives</button>
+      </div>
+      <div class="mt-xs">
+        <input id="cspRawStringInput" class="text-input mono full" type="text" aria-label="Raw CSP Policy String" placeholder="default-src 'none'; script-src 'self'; connect-src 'none'...">
+      </div>
+
+      <div class="workbench-grid mt-md">
+        <div>
+          <div class="directive-grid">
+            <div class="field-group">
+              <label for="cspDefaultSrc">default-src</label>
+              <input id="cspDefaultSrc" class="text-input mono" type="text" value="'none'">
+            </div>
+            <div class="field-group">
+              <label for="cspScriptSrc">script-src</label>
+              <input id="cspScriptSrc" class="text-input mono" type="text" value="'self'">
+            </div>
+            <div class="field-group">
+              <label for="cspStyleSrc">style-src</label>
+              <input id="cspStyleSrc" class="text-input mono" type="text" value="'self'">
+            </div>
+            <div class="field-group">
+              <label for="cspImgSrc">img-src</label>
+              <input id="cspImgSrc" class="text-input mono" type="text" value="'self' data:">
+            </div>
+            <div class="field-group">
+              <label for="cspFontSrc">font-src</label>
+              <input id="cspFontSrc" class="text-input mono" type="text" value="'self'">
+            </div>
+            <div class="field-group">
+              <label for="cspConnectSrc">connect-src</label>
+              <input id="cspConnectSrc" class="text-input mono" type="text" value="'none'">
+            </div>
+            <div class="field-group">
+              <label for="cspFrameSrc">frame-src</label>
+              <input id="cspFrameSrc" class="text-input mono" type="text" value="'none'">
+            </div>
+            <div class="field-group">
+              <label for="cspFrameAncestors">frame-ancestors</label>
+              <input id="cspFrameAncestors" class="text-input mono" type="text" value="'none'">
+            </div>
+            <div class="field-group">
+              <label for="cspObjectSrc">object-src</label>
+              <input id="cspObjectSrc" class="text-input mono" type="text" value="'none'">
+            </div>
+            <div class="field-group">
+              <label for="cspBaseUri">base-uri</label>
+              <input id="cspBaseUri" class="text-input mono" type="text" value="'self'">
+            </div>
+            <div class="field-group">
+              <label for="cspFormAction">form-action</label>
+              <input id="cspFormAction" class="text-input mono" type="text" value="'self'">
+            </div>
+            <div class="field-group">
+              <label for="cspWorkerSrc">worker-src</label>
+              <input id="cspWorkerSrc" class="text-input mono" type="text" value="'none'">
+            </div>
+            <div class="field-group">
+              <label for="cspManifestSrc">manifest-src</label>
+              <input id="cspManifestSrc" class="text-input mono" type="text" value="'self'">
+            </div>
+            <div class="field-group">
+              <label for="cspReportTo">report-to / report-uri</label>
+              <div class="btn-group">
+                <input id="cspReportTo" class="text-input mono" type="text" placeholder="csp-endpoint">
+                <input id="cspReportUri" class="text-input mono" type="text" placeholder="/api/csp-report">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="editor-pane">
+          <div class="editor-header">
+            <span class="editor-label">Export Production CSP Snippet</span>
+            <div class="btn-group">
+              <button id="cspCopyOutputBtn" class="btn btn-sm" type="button">Copy Snippet</button>
+              <button id="cspDownloadOutputBtn" class="btn btn-primary btn-sm" type="button">Download Config</button>
+            </div>
+          </div>
+          <div class="btn-group" role="tablist" aria-label="CSP Output Format">
+            <button id="cspOutCloudflareBtn" class="btn btn-sm active" type="button">Cloudflare _headers</button>
+            <button id="cspOutNginxBtn" class="btn btn-sm" type="button">Nginx</button>
+            <button id="cspOutVercelBtn" class="btn btn-sm" type="button">Vercel JSON</button>
+            <button id="cspOutApacheBtn" class="btn btn-sm" type="button">Apache</button>
+            <button id="cspOutMetaBtn" class="btn btn-sm" type="button">HTML &lt;meta&gt;</button>
+            <button id="cspOutRawBtn" class="btn btn-sm" type="button">Raw Header</button>
+          </div>
+          <textarea id="cspOutputArea" class="code-textarea output-area" readonly spellcheck="false" aria-label="Generated CSP Config Output"></textarea>
+        </div>
+      </div>
+
+      <div class="mt-md">
+        <h2 class="pane-title">Live CSP Directive Risk Audit</h2>
+        <div id="cspFindingsList" class="findings-list"></div>
+      </div>
+    </div>
+
+    <!-- Panel 2: HTTP Security Header Inspector / Grader -->
+    <div id="panelGrader" class="hidden">
+      <div class="toolbar-row">
+        <div class="btn-group">
+          <span class="muted-small">Sample Dumps:</span>
+          <button id="graderPresetAPlusBtn" class="btn btn-sm" type="button">Hardened Static (Grade A+)</button>
+          <button id="graderPresetSaasBtn" class="btn btn-sm" type="button">Standard SaaS (Grade B/C)</button>
+          <button id="graderPresetWeakBtn" class="btn btn-sm" type="button">Weak Legacy (Grade F)</button>
+        </div>
+        <div class="btn-group">
+          <label class="file-label">Load .txt/.headers <input id="headersFileInput" type="file" accept=".txt,.headers,.log"></label>
+          <button id="graderRunBtn" class="btn btn-primary btn-sm" type="button">Inspect &amp; Grade</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="kpi-label">Security Grade</div>
+          <div class="mt-xs"><span id="graderGradeBadge" class="grade-badge grade-B">B</span></div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Total Score</div>
+          <div id="graderScoreValue" class="kpi-value kpi-info">0 / 100</div>
+          <div id="graderMetaSummary" class="kpi-sub">HTTP Response · 0 headers</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Execution Scope</div>
+          <div class="kpi-value kpi-success">Local</div>
+          <div class="kpi-sub">connect-src 'none' · Zero server upload</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Remediation Targets</div>
+          <div class="kpi-value kpi-accent">4</div>
+          <div class="kpi-sub">Nginx · Cloudflare · Vercel · Apache</div>
+        </div>
+      </div>
+
+      <div class="workbench-grid">
+        <div class="editor-pane">
+          <label class="editor-label" for="rawHeadersInput">Paste Raw HTTP Response Headers (e.g., <code>curl -I https://example.com</code>)</label>
+          <textarea id="rawHeadersInput" class="code-textarea" spellcheck="false" placeholder="HTTP/2 200&#10;Content-Security-Policy: ...&#10;Strict-Transport-Security: ..."></textarea>
+        </div>
+        <div class="editor-pane">
+          <div class="editor-header">
+            <span class="editor-label">Copy-Ready Hardened Server Config</span>
+            <div class="btn-group">
+              <button id="graderCopyFixBtn" class="btn btn-sm" type="button">Copy Fix</button>
+              <button id="graderDownloadFixBtn" class="btn btn-primary btn-sm" type="button">Download Fix</button>
+            </div>
+          </div>
+          <div class="btn-group" role="tablist" aria-label="Server Remediation Target">
+            <button id="graderFixNginxBtn" class="btn btn-sm active" type="button">Nginx</button>
+            <button id="graderFixCloudflareBtn" class="btn btn-sm" type="button">Cloudflare _headers</button>
+            <button id="graderFixVercelBtn" class="btn btn-sm" type="button">Vercel vercel.json</button>
+            <button id="graderFixApacheBtn" class="btn btn-sm" type="button">Apache .htaccess</button>
+          </div>
+          <textarea id="graderFixOutputArea" class="code-textarea output-area" readonly spellcheck="false" aria-label="Server Remediation Config"></textarea>
+        </div>
+      </div>
+
+      <div class="mt-md">
+        <h2 class="pane-title">Per-Header Diagnostic Breakdown</h2>
+        <div id="graderChecksList" class="findings-list"></div>
+      </div>
+    </div>
+
+    <!-- Panel 3: RFC 9116 security.txt & AI-Crawler robots.txt -->
+    <div id="panelPolicies" class="hidden">
+      <div class="workbench-grid">
+        <!-- security.txt -->
+        <div class="card">
+          <div class="toolbar-row">
+            <div>
+              <h2 class="pane-title">RFC 9116 <code>/.well-known/security.txt</code> Builder</h2>
+              <p class="muted-small">Required Contact + ISO-8601 Expires validation per RFC 9116.</p>
+            </div>
+            <span id="secTxtStatusPill" class="pill pill-success">RFC 9116 Valid</span>
+          </div>
+
+          <div class="directive-grid">
+            <div class="field-group">
+              <label for="secContactsInput">Contact (one per line: mailto:/https:)</label>
+              <textarea id="secContactsInput" class="code-textarea compact" spellcheck="false">mailto:security@example.com
+https://example.com/security-policy</textarea>
+            </div>
+            <div>
+              <div class="field-group">
+                <label for="secExpiresInput">Expires (ISO-8601 UTC)</label>
+                <input id="secExpiresInput" class="text-input mono" type="text">
+                <div class="btn-group mt-xs">
+                  <button id="secExpires6mBtn" class="btn btn-sm" type="button">+6 Months</button>
+                  <button id="secExpires1yBtn" class="btn btn-sm" type="button">+11 Months</button>
+                </div>
+              </div>
+              <div class="field-group mt-xs">
+                <label for="secLangInput">Preferred-Languages</label>
+                <input id="secLangInput" class="text-input mono" type="text" value="en, de, ja">
+              </div>
+              <div class="field-group mt-xs">
+                <label for="secCanonicalInput">Canonical URL</label>
+                <input id="secCanonicalInput" class="text-input mono" type="text" value="https://example.com/.well-known/security.txt">
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="secEncryptionInput">Encryption (PGP Key URL)</label>
+              <input id="secEncryptionInput" class="text-input mono" type="text" value="https://example.com/.well-known/pgp-key.asc">
+            </div>
+            <div class="field-group">
+              <label for="secAckInput">Acknowledgments URL</label>
+              <input id="secAckInput" class="text-input mono" type="text" value="https://example.com/security/hall-of-fame">
+            </div>
+            <div class="field-group">
+              <label for="secPolicyInput">Policy URL</label>
+              <input id="secPolicyInput" class="text-input mono" type="text" value="https://example.com/vulnerability-disclosure">
+            </div>
+            <div class="field-group">
+              <label for="secHiringInput">Hiring URL (optional)</label>
+              <input id="secHiringInput" class="text-input mono" type="text" placeholder="https://example.com/careers/security">
+            </div>
+            <div class="field-group">
+              <label for="secCsafInput">CSAF provider-metadata.json (optional)</label>
+              <input id="secCsafInput" class="text-input mono" type="text" placeholder="https://example.com/.well-known/csaf/provider-metadata.json">
+            </div>
+          </div>
+
+          <div class="editor-header mt-sm">
+            <span class="editor-label">Generated <code>security.txt</code></span>
+            <div class="btn-group">
+              <button id="secCopyBtn" class="btn btn-sm" type="button">Copy security.txt</button>
+              <button id="secDownloadBtn" class="btn btn-primary btn-sm" type="button">Download security.txt</button>
+            </div>
+          </div>
+          <textarea id="secTxtOutputArea" class="code-textarea compact output-area mt-xs" readonly spellcheck="false" aria-label="Generated security.txt"></textarea>
+          <div id="secTxtNotes" class="findings-list"></div>
+        </div>
+
+        <!-- AI robots.txt -->
+        <div class="card">
+          <div class="toolbar-row">
+            <div>
+              <h2 class="pane-title">14-Bot AI Crawler &amp; Security <code>robots.txt</code></h2>
+              <p class="muted-small">Separate AI search citations from model training &amp; block sensitive routes.</p>
+            </div>
+            <span id="robotsSummaryPill" class="pill pill-info">6 Allowed · 8 Blocked</span>
+          </div>
+
+          <div class="btn-group">
+            <button id="robotsPresetSearchOnlyBtn" class="btn btn-sm" type="button">Allow AI Search, Block Training</button>
+            <button id="robotsPresetOpenAllBtn" class="btn btn-sm" type="button">Open All AI Discovery</button>
+            <button id="robotsPresetStrictBtn" class="btn btn-sm" type="button">Block All 14 AI Bots</button>
+          </div>
+
+          <div class="directive-grid mt-sm">
+            <div class="field-group">
+              <label for="robotsSitemapInput">Sitemap URL</label>
+              <input id="robotsSitemapInput" class="text-input mono" type="text" value="https://example.com/sitemap.xml">
+            </div>
+            <div class="field-group">
+              <label for="robotsLlmsInput">llms.txt Reference URL</label>
+              <input id="robotsLlmsInput" class="text-input mono" type="text" value="https://example.com/llms.txt">
+            </div>
+            <div class="field-group">
+              <label for="robotsSensitiveInput">Sensitive Disallow Paths (one per line)</label>
+              <textarea id="robotsSensitiveInput" class="code-textarea compact" spellcheck="false">/admin/
+/.env
+/.git/
+/api/internal/</textarea>
+            </div>
+            <div>
+              <div class="field-group">
+                <label for="robotsCrawlDelayInput">Optional Crawl-delay (seconds)</label>
+                <input id="robotsCrawlDelayInput" class="text-input mono" type="text" placeholder="e.g. 5">
+              </div>
+              <div class="options-bar mt-sm">
+                <label><input id="robotsWildcardAllow" type="checkbox" checked> Allow <code>User-agent: *</code></label>
+              </div>
+            </div>
+          </div>
+
+          <div id="aiBotsMatrix" class="bot-grid"></div>
+
+          <div class="editor-header mt-md">
+            <span class="editor-label">Generated <code>robots.txt</code></span>
+            <div class="btn-group">
+              <button id="robotsCopyBtn" class="btn btn-sm" type="button">Copy robots.txt</button>
+              <button id="robotsDownloadBtn" class="btn btn-primary btn-sm" type="button">Download robots.txt</button>
+            </div>
+          </div>
+          <textarea id="robotsOutputArea" class="code-textarea compact output-area mt-xs" readonly spellcheck="false" aria-label="Generated robots.txt"></textarea>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section aria-label="Automated Security, AI Readiness MCPs and Commercial Packs">
+    <h2 class="section-heading">Automate Live Domain Audits, KEV Monitoring &amp; DevSecOps Evidence Packs</h2>
+    <div class="grid-3">
+      <article class="cta-card">
+        <div>
+          <span class="pill">Apify Cloud MCP · Live</span>
+          <h3>Domain TLS/SSL, DoH DNS &amp; Security Headers Radar MCP</h3>
+          <p>Audit live domains at scale over direct SNI TLS sockets, Cloudflare/Google DoH (SPF, DMARC, DKIM, BIMI, CAA), and HTTPS security header checks in Claude, Cursor, or CI.</p>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn-primary btn-sm" href="https://apify.com/devpulse_labs/domain-tls-dns-security-mcp" target="_blank" rel="sponsored noopener noreferrer">Run Domain Security MCP →</a>
+          <a class="btn btn-sm" href="https://mcp.apify.com/?actors=devpulse_labs/domain-tls-dns-security-mcp" target="_blank" rel="sponsored noopener noreferrer">Hosted MCP →</a><a class="btn btn-sm" href="https://github.com/allengoldon/domain-tls-dns-security-mcp" target="_blank" rel="noopener noreferrer">GitHub Source →</a>
+        </div>
+      </article>
+      <article class="cta-card">
+        <div>
+          <span class="pill">Apify Cloud MCP · Live</span>
+          <h3>AI Site Readiness (llms.txt) &amp; SEO Auditor MCP</h3>
+          <p>Verify live /llms.txt, 14-bot AI crawler /robots.txt policies, XML sitemaps, Schema.org JSON-LD, and TLS security posture automatically across client or competitor domains.</p>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn-primary btn-sm" href="https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp" target="_blank" rel="sponsored noopener noreferrer">Run AI Site Audit MCP →</a>
+          <a class="btn btn-sm" href="https://mcp.apify.com/?actors=devpulse_labs/ai-site-seo-llms-audit-mcp" target="_blank" rel="sponsored noopener noreferrer">Hosted MCP →</a><a class="btn btn-sm" href="https://github.com/allengoldon/ai-site-seo-llms-audit-mcp" target="_blank" rel="noopener noreferrer">GitHub Source →</a>
+        </div>
+      </article>
+      <article class="cta-card">
+        <div>
+          <span class="pill">Apify Cloud MCP · Live</span>
+          <h3>CISA KEV &amp; NIST NVD CVE Radar MCP</h3>
+          <p>Track actively exploited CISA Known Exploited Vulnerabilities and NIST NVD CVE 2.0 priority advisories directly inside your AI agent security workflows.</p>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn-primary btn-sm" href="https://apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Run KEV &amp; NVD Radar MCP →</a>
+          <a class="btn btn-sm" href="https://mcp.apify.com/?actors=devpulse_labs/cisa-kev-nvd-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">Hosted MCP →</a><a class="btn btn-sm" href="https://github.com/allengoldon/cisa-kev-nvd-radar-mcp" target="_blank" rel="noopener noreferrer">GitHub Source →</a>
+        </div>
+      </article>
+      <article class="cta-card">
+        <div>
+          <span class="pill">B2B Security Kit · $49 / $99</span>
+          <h3>DevSecOps &amp; Vendor KYB Evidence Pack</h3>
+          <p>Zero-dependency Python CLI scanning dependencies, Dockerfiles, TLS, SPF/DMARC, and HTTP headers into white-label Security Evidence Dossiers + 40Q SOC 2 answer bank.</p>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">Get DevSecOps Pack ($49/$99) →</a>
+          
+        </div>
+      </article>
+      <article class="cta-card">
+        <div>
+          <span class="pill">Agency Kit · $49 / $99</span>
+          <h3>AI Search GEO/SEO Agency Delivery Kit</h3>
+          <p>Zero-dependency AI Search Readiness CLI auditor (0-100 scoring), white-label HTML/PDF client deliverables, llms.txt &amp; 14-bot robots.txt patchers, and GitHub Actions monitor.</p>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit" target="_blank" rel="sponsored noopener noreferrer">Get AI GEO Agency Kit ($49/$99) →</a>
+          
+        </div>
+      </article>
+      <article class="cta-card">
+        <div>
+          <span class="pill">Flagship All-Access · Save 60%+ ($99/$149)</span>
+          <h3>DevPulse All-Access B2B &amp; MCP Bundle</h3>
+          <p>Unlock all 4 flagship B2B kits (DevSecOps Evidence Pack, AI GEO Agency Kit, MCP Production Starter Kit, OpsGuard) + Unified Audit Runner + All Apify MCP bridges.</p>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">Get All-Access Bundle ($99/$149) →</a>
+          
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="card" aria-label="HTTP Security Header Grading Rubric">
+    <h2 class="pane-title">HTTP Security Header Grading Rubric (100-Point Scale)</h2>
+    <p class="muted-small">All header parsing, CSP directive linting, and server config generation execute locally in browser memory.</p>
+    <div class="table-wrap mt-sm">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Security Control</th>
+            <th>Weight</th>
+            <th>Grade A+ Baseline</th>
+            <th>Common Pitfalls Flagged</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>Content-Security-Policy</code></td>
+            <td>28 pts</td>
+            <td><code>default-src 'none'</code> or <code>'self'</code>, <code>object-src 'none'</code>, <code>base-uri 'self'</code>, <code>frame-ancestors 'none'</code></td>
+            <td><code>'unsafe-inline'</code>, <code>'unsafe-eval'</code>, wildcard <code>*</code>, <code>http://</code></td>
+          </tr>
+          <tr>
+            <td><code>Strict-Transport-Security</code></td>
+            <td>18 pts</td>
+            <td><code>max-age=63072000; includeSubDomains; preload</code></td>
+            <td>Missing header or <code>max-age &lt; 31536000</code></td>
+          </tr>
+          <tr>
+            <td><code>X-Content-Type-Options</code></td>
+            <td>12 pts</td>
+            <td><code>nosniff</code></td>
+            <td>MIME confusion / script execution on asset uploads</td>
+          </tr>
+          <tr>
+            <td><code>X-Frame-Options</code> / <code>frame-ancestors</code></td>
+            <td>12 pts</td>
+            <td><code>DENY</code> + CSP <code>frame-ancestors 'none'</code></td>
+            <td>Clickjacking exposure when omitted</td>
+          </tr>
+          <tr>
+            <td><code>Referrer-Policy</code> &amp; <code>Permissions-Policy</code></td>
+            <td>18 pts</td>
+            <td><code>no-referrer</code> / <code>strict-origin-when-cross-origin</code> + locked sensors</td>
+            <td>URL query token leaks &amp; unrestricted hardware APIs</td>
+          </tr>
+          <tr>
+            <td>COOP/CORP + Fingerprint/CORS/Cookie</td>
+            <td>12 pts + Guardrails</td>
+            <td><code>same-origin</code> isolation, hidden versions, <code>Secure; HttpOnly; SameSite</code></td>
+            <td><code>ACA-Origin: *</code> with credentials, exposed <code>X-Powered-By</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Built by <strong>DevPulse Labs</strong> · Strict CSP <code>default-src 'none'; connect-src 'none'</code> · Zero uploads, zero tracking.</span>
+      <div class="btn-group">
+        <a href="../../privacy/">Zero-Upload Privacy</a>
+        <a href="https://apify.com/devpulse_labs/domain-tls-dns-security-mcp" target="_blank" rel="sponsored noopener noreferrer">Domain TLS/DNS MCP</a>
+        <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Pack ($49/$99)</a>
+        <a href="https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit" target="_blank" rel="sponsored noopener noreferrer">AI GEO Kit ($49/$99)</a>
+        <a href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99/$149)</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toastMsg" class="toast hidden" role="status" aria-live="polite"></div>
+  <script src="../../assets/security-engine.js" defer></script>
+  <script src="../../assets/app.js" defer></script>
+</body>
+</html>

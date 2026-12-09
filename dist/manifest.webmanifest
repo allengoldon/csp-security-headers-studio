@@ -1,0 +1,17 @@
+{
+  "name": "DevPulse CSP & Security Headers Studio",
+  "short_name": "CSP & Security Studio",
+  "description": "Zero-Upload CSP Policy Builder, HTTP Security Header Grader (A+ to F) & RFC 9116 security.txt / AI robots.txt Studio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

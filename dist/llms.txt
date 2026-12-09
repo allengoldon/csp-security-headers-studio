@@ -1,0 +1,18 @@
+# DevPulse CSP & Security Headers Studio
+
+> Zero-Upload CSP Policy Builder, HTTP Security Header Grader (A+ to F) & RFC 9116 security.txt / AI robots.txt Studio. 100% browser-local execution with strict default-src 'none'; connect-src 'none' CSP.
+
+## Interactive Zero-Upload Security Tools
+
+- [Interactive CSP Policy Builder & Risk Auditor](https://allengoldon.github.io/csp-security-headers-studio/tools/csp-policy-builder/): Design CSP Level 3 directives visually, lint XSS/clickjacking risks, and export Nginx, Cloudflare Pages, Vercel, Apache, and HTML meta snippets.
+- [HTTP Security Header Inspector & A+ to F Grader](https://allengoldon.github.io/csp-security-headers-studio/tools/http-headers-grader/): Paste raw HTTP response headers for instant A+ to F grading and copy-ready server hardening configs.
+- [RFC 9116 security.txt & AI-Crawler robots.txt Generator](https://allengoldon.github.io/csp-security-headers-studio/tools/security-txt-ai-policy/): Build validated /.well-known/security.txt disclosures and 14-bot AI search vs training robots.txt policies.
+
+## Automated DevPulse Cloud MCPs & B2B Security Packs
+
+- [Domain TLS/SSL, DoH DNS & Security Headers Radar MCP](https://apify.com/devpulse_labs/domain-tls-dns-security-mcp): Live domain TLS, SPF/DMARC/CAA, and security header auditing via Apify Cloud MCP.
+- [AI Site Readiness (llms.txt) & SEO Auditor MCP](https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp): Automated /llms.txt, 14-bot AI robots.txt, sitemap, and Schema.org auditing.
+- [CISA KEV & NIST NVD CVE Radar MCP](https://apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp): Real-time CISA Known Exploited Vulnerabilities and NVD CVE priority intelligence.
+- [DevSecOps & Vendor KYB Evidence Pack ($49/$99)](https://havsoul.gumroad.com/l/devsecops-evidence-pack): Zero-dependency security CLI, white-label Security Evidence Dossiers, and 40Q SOC 2 answer bank.
+- [AI Search GEO/SEO Agency Delivery Kit ($49/$99)](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit): White-label AI search readiness CLI auditor, llms.txt & 14-bot robots.txt patchers.
+- [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code for all 4 flagship B2B kits + Unified Audit Runner + All Apify MCP bridges.

@@ -1,0 +1,139 @@
+{
+  "site": {
+    "name": "DevPulse CSP & Security Headers Studio",
+    "short_name": "CSP & Security Studio",
+    "tagline": "Zero-Upload CSP Policy Builder, HTTP Security Header Grader (A+ to F) & RFC 9116 security.txt / AI robots.txt Studio",
+    "base_url": "https://allengoldon.github.io/csp-security-headers-studio",
+    "repo_url": "https://github.com/allengoldon/csp-security-headers-studio",
+    "author": "DevPulse Labs",
+    "apify_publisher": "devpulse_labs",
+    "apify_profile_url": "https://apify.com/devpulse_labs",
+    "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'self'"
+  },
+  "featured_products": [
+    {
+      "id": "domain-tls-dns-security-mcp",
+      "badge": "Apify Cloud MCP · Live",
+      "title": "Domain TLS/SSL, DoH DNS & Security Headers Radar MCP",
+      "description": "Audit live domains at scale over direct SNI TLS sockets, Cloudflare/Google DoH (SPF, DMARC, DKIM, BIMI, CAA), and HTTPS security header checks in Claude, Cursor, or CI.",
+      "url": "https://apify.com/devpulse_labs/domain-tls-dns-security-mcp",
+      "secondary_url": "https://mcp.apify.com/?actors=devpulse_labs/domain-tls-dns-security-mcp",
+      "github_url": "https://github.com/allengoldon/domain-tls-dns-security-mcp",
+      "cta_label": "Run Domain Security MCP →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "ai-site-seo-llms-audit-mcp",
+      "badge": "Apify Cloud MCP · Live",
+      "title": "AI Site Readiness (llms.txt) & SEO Auditor MCP",
+      "description": "Verify live /llms.txt, 14-bot AI crawler /robots.txt policies, XML sitemaps, Schema.org JSON-LD, and TLS security posture automatically across client or competitor domains.",
+      "url": "https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp",
+      "secondary_url": "https://mcp.apify.com/?actors=devpulse_labs/ai-site-seo-llms-audit-mcp",
+      "github_url": "https://github.com/allengoldon/ai-site-seo-llms-audit-mcp",
+      "cta_label": "Run AI Site Audit MCP →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "cisa-kev-nvd-radar-mcp",
+      "badge": "Apify Cloud MCP · Live",
+      "title": "CISA KEV & NIST NVD CVE Radar MCP",
+      "description": "Track actively exploited CISA Known Exploited Vulnerabilities and NIST NVD CVE 2.0 priority advisories directly inside your AI agent security workflows.",
+      "url": "https://apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp",
+      "secondary_url": "https://mcp.apify.com/?actors=devpulse_labs/cisa-kev-nvd-radar-mcp",
+      "github_url": "https://github.com/allengoldon/cisa-kev-nvd-radar-mcp",
+      "cta_label": "Run KEV & NVD Radar MCP →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "devsecops-evidence-pack",
+      "badge": "B2B Security Kit · $49 / $99",
+      "title": "DevSecOps & Vendor KYB Evidence Pack",
+      "description": "Zero-dependency Python CLI scanning dependencies, Dockerfiles, TLS, SPF/DMARC, and HTTP headers into white-label Security Evidence Dossiers + 40Q SOC 2 answer bank.",
+      "url": "https://havsoul.gumroad.com/l/devsecops-evidence-pack",
+      "cta_label": "Get DevSecOps Pack ($49/$99) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "ai-geo-audit-agency-kit",
+      "badge": "Agency Kit · $49 / $99",
+      "title": "AI Search GEO/SEO Agency Delivery Kit",
+      "description": "Zero-dependency AI Search Readiness CLI auditor (0-100 scoring), white-label HTML/PDF client deliverables, llms.txt & 14-bot robots.txt patchers, and GitHub Actions monitor.",
+      "url": "https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit",
+      "cta_label": "Get AI GEO Agency Kit ($49/$99) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "devpulse-all-access-bundle",
+      "badge": "Flagship All-Access · Save 60%+ ($99/$149)",
+      "title": "DevPulse All-Access B2B & MCP Bundle",
+      "description": "Unlock all 4 flagship B2B kits (DevSecOps Evidence Pack, AI GEO Agency Kit, MCP Production Starter Kit, OpsGuard) + Unified Audit Runner + All Apify MCP bridges.",
+      "url": "https://havsoul.gumroad.com/l/devpulse-all-access-bundle",
+      "cta_label": "Get All-Access Bundle ($99/$149) →",
+      "rel": "sponsored noopener noreferrer"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "csp-policy-builder",
+      "tab_id": "csp",
+      "default_tab": "csp",
+      "nav_label": "CSP Builder",
+      "seo_title": "Interactive Content-Security-Policy (CSP) Builder & Risk Auditor (Zero-Upload)",
+      "h1": "Interactive Content-Security-Policy (CSP) Builder & Risk Auditor",
+      "description": "Design strict Content-Security-Policy headers visually with directive risk linting and instant Nginx, Cloudflare Pages, Vercel, Apache, and HTML meta tag exports 100% locally.",
+      "intro": "Configure CSP Level 3 directives or load a hardened preset below to inspect XSS/clickjacking risks and export production configs for Nginx, Cloudflare, Vercel, and Apache."
+    },
+    {
+      "slug": "http-headers-grader",
+      "tab_id": "grader",
+      "default_tab": "grader",
+      "nav_label": "Header Grader (A+-F)",
+      "seo_title": "HTTP Security Header Inspector & Grader (A+ to F) with Nginx/Cloudflare/Vercel/Apache Fixes",
+      "h1": "HTTP Security Header Inspector & A+ to F Grader",
+      "description": "Paste raw HTTP response headers to get an instant A+ to F security grade, CSP/HSTS/CORS/Cookie diagnostics, and copy-ready Nginx, Cloudflare, Vercel, and Apache remediation.",
+      "intro": "Paste raw response headers from curl -I or browser DevTools to calculate an A+ to F security grade and generate copy-ready server hardening snippets locally with connect-src 'none'."
+    },
+    {
+      "slug": "security-txt-ai-policy",
+      "tab_id": "policies",
+      "default_tab": "policies",
+      "nav_label": "security.txt & AI robots.txt",
+      "seo_title": "RFC 9116 security.txt & AI-Crawler robots.txt Policy Generator (Zero-Upload)",
+      "h1": "RFC 9116 security.txt & AI-Crawler robots.txt Policy Generator",
+      "description": "Generate RFC 9116 compliant /.well-known/security.txt disclosures and granular 14-bot AI crawler robots.txt policies (search citation vs training) completely offline in your browser.",
+      "intro": "Build validated RFC 9116 security.txt disclosures and separate AI search visibility (OAI-SearchBot, PerplexityBot, Claude-SearchBot) from model training scrapers locally."
+    }
+  ],
+  "sister_sites": [
+    {
+      "name": "DevPulse GEO Tools",
+      "url": "https://allengoldon.github.io/llms-txt-geo-tools/",
+      "summary": "Zero-upload llms.txt generator, 14-bot AI robots.txt diff comparator, and Schema.org JSON-LD validator."
+    },
+    {
+      "name": "DevPulse JSON Schema & Zod Studio",
+      "url": "https://allengoldon.github.io/json-schema-zod-studio/",
+      "summary": "Zero-upload JSON & YAML to JSON Schema Draft-2020-12, TypeScript, Zod, Pydantic v2 & TOON compactness studio."
+    },
+    {
+      "name": "DevPulse OpenAPI Diff Studio",
+      "url": "https://allengoldon.github.io/openapi-diff-studio/",
+      "summary": "Zero-upload OpenAPI 3.x, Swagger 2.0, JSON Schema & Webhook payload breaking-change diff checker."
+    },
+    {
+      "name": "DevPulse MCP Config Studio",
+      "url": "https://allengoldon.github.io/mcp-config-studio/",
+      "summary": "Zero-upload multi-client MCP Config Generator & JSON Validator for Claude Desktop, Cursor, Windsurf, VS Code & Cline."
+    },
+    {
+      "name": "ZeroUpload Micro-Tools Hub",
+      "url": "https://allengoldon.github.io/zeroupload-micro-tools/",
+      "summary": "6 privacy-first browser suites: JSON/CSV/Diff, Cron simulator, Regex extractor, Canvas compressor, PDF builder, and JWT decoder."
+    },
+    {
+      "name": "DevPulse Tools",
+      "url": "https://allengoldon.github.io/devpulse-tools/",
+      "summary": "Ecosystem hub + margin/VAT calculator (EN/JA/DE), CSV/JSON/Markdown converter, local CSV auditor, and LLM cost calculator."
+    }
+  ]
+}
