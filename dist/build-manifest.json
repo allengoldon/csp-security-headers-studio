@@ -1,27 +1,27 @@
 {
   "name": "DevPulse CSP & Security Headers Studio",
   "base_url": "https://allengoldon.github.io/csp-security-headers-studio",
-  "built_at": "2026-12-09T12:42:37.505170+00:00",
+  "built_at": "2026-12-19T02:34:00.586327+00:00",
   "page_count": 8,
   "file_count": 18,
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "404.html": "c2f5759706e6fc0d369a5195e270e8181c2d36b85ced26367ed0af985267b9a3",
+    "404.html": "4f839ed0d2ee61615012ebad9db39da5efda9f3f5f9938ce88599336783c7c29",
     "_headers": "1741f48cb98ce9632157839de1f3fa155465c980bf28323c06739db4b3685da9",
-    "about/index.html": "2650a14b1c2f3d2348f7de8704d7544e7925a86dbe0a9678ef498f4d3262adab",
+    "about/index.html": "468627e0e5e6340242700b49b45eb8dbe290a53d8257aef2f943ca7aa46598f4",
     "assets/app.js": "a855b9147a0dbfd2193d0fd747dc6e1362677fad76e4a761ca84bed52f25ac3b",
     "assets/icon.svg": "9ae49ff59f7a397393777025249b61f333490f3c0b2c057411aadcc1ad2ec6f5",
     "assets/security-engine.js": "220b4a7454fb52e16be7badc3e09e2d6d2e07ac2c62d239f1b7e7462c7d20d2b",
-    "assets/styles.css": "a6af306246d1fc9284dcb564e260d81e7368500924e37e72035b6948da134bbe",
-    "contact/index.html": "650d90dadb8ef7692746c9c3bc73d5e178ee329d3c45bd1c0c573b4026552828",
-    "index.html": "06e3de46d236f366d650bc1e12aa60bef2ad6a3b89d7382ccf434c581c468006",
+    "assets/styles.css": "ad70bfeb59866ce4c0a75f017428a2df64105d580e0015c06bf54bb92acef586",
+    "contact/index.html": "701fd03c21cf6a88c36a4a5e93e35fab3ce14a10d1480882aeb2f3d544a7b9dd",
+    "index.html": "ccfb8ebbffb26ce36494882f534f2e978f1ac8cad6fdaa27a4a8594c015c1018",
     "llms.txt": "485698fd491ec11ea07ab73291a96abac5ebf10f2b2e56d1dcc101f7433b2dae",
     "manifest.webmanifest": "9c5ff81230263baba4a4186e29c3f0c32da008d845e94ef4b3f3cee4fe91e66e",
-    "privacy/index.html": "1c1542b77a59133c5590486d0cb48bc31d5d9c453fb85e26dc6982aeb0534669",
+    "privacy/index.html": "4a05b3c31f318d316e637b7e7ea56136ccd2cfcda38c514a50f8213dbfda8498",
     "robots.txt": "41d4d4c18e72d60b5bcc48cb3a8d63b1b94667092589688d3a477bca981f842c",
     "sitemap.xml": "e95c7ae92d1808f173f4e7bc1d7d48fbc956bcc3e54358b9583498450c81e519",
-    "tools/csp-policy-builder/index.html": "5127e5e2acab23c93f3967b98a1ef1fb8a847da1230c064b873286da95156982",
-    "tools/http-headers-grader/index.html": "44abef33eb8badb9832d335a127a2da624af8a1a769f710027e80c5da8d6e86c",
-    "tools/security-txt-ai-policy/index.html": "114fe614ab42b80110d1cedc39f7f41d735032ff0f54e40cd4b697c841656e15"
+    "tools/csp-policy-builder/index.html": "8e7a56ebc6c95439e3917f445fd6ff35c14d15bc4a80b2ed2af865a8624e7b04",
+    "tools/http-headers-grader/index.html": "6cf4325cd4d9177c7e53cf5633985d9cae46262ddfaaec64a8968e1904135ab6",
+    "tools/security-txt-ai-policy/index.html": "a177f4f12957f552f250023e47f951f4dca810db0452c038af2b393594711cf5"
   }
 }
