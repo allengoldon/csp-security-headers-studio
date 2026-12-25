@@ -46,20 +46,20 @@
     },
     {
       "id": "devsecops-evidence-pack",
-      "badge": "B2B Security Kit · $49 / $99",
+      "badge": "B2B Security Kit · $29 / $59",
       "title": "DevSecOps & Vendor KYB Evidence Pack",
       "description": "Zero-dependency Python CLI scanning dependencies, Dockerfiles, TLS, SPF/DMARC, and HTTP headers into white-label Security Evidence Dossiers + 40Q SOC 2 answer bank.",
       "url": "https://havsoul.gumroad.com/l/devsecops-evidence-pack",
-      "cta_label": "Get DevSecOps Pack ($49/$99) →",
+      "cta_label": "Get DevSecOps Pack ($29/$59) →",
       "rel": "sponsored noopener noreferrer"
     },
     {
       "id": "ai-geo-audit-agency-kit",
-      "badge": "Agency Kit · $49 / $99",
+      "badge": "Agency Kit · $29 / $59",
       "title": "AI Search GEO/SEO Agency Delivery Kit",
       "description": "Zero-dependency AI Search Readiness CLI auditor (0-100 scoring), white-label HTML/PDF client deliverables, llms.txt & 14-bot robots.txt patchers, and GitHub Actions monitor.",
       "url": "https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit",
-      "cta_label": "Get AI GEO Agency Kit ($49/$99) →",
+      "cta_label": "Get AI GEO Agency Kit ($29/$59) →",
       "rel": "sponsored noopener noreferrer"
     },
     {

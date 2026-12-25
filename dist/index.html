@@ -11,7 +11,8 @@
   <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="stylesheet" href="./assets/styles.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "DevPulse CSP & Security Headers Studio", "url": "https://allengoldon.github.io/csp-security-headers-studio/", "applicationCategory": "SecurityApplication", "operatingSystem": "Any", "description": "Zero-Upload CSP Policy Builder, HTTP Security Header Grader (A+ to F) & RFC 9116 security.txt / AI robots.txt Studio", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "DevPulse Labs"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DevPulse CSP & Security Headers Studio", "url": "https://allengoldon.github.io/csp-security-headers-studio/", "applicationCategory": "SecurityApplication", "operatingSystem": "Any", "description": "Zero-Upload CSP Policy Builder, HTTP Security Header Grader (A+ to F) & RFC 9116 security.txt / AI robots.txt Studio", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "DevPulse Labs"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are pasted HTTP response headers or staging CSP policies sent to any backend server?", "acceptedAnswer": {"@type": "Answer", "text": "No. DevPulse CSP & Security Headers Studio enforces default-src 'none'; connect-src 'none' so every header dump, cookie flag audit, and security.txt draft stays strictly in browser memory."}}, {"@type": "Question", "name": "Which server configurations can be exported from the A+ to F header grader?", "acceptedAnswer": {"@type": "Answer", "text": "You can export hardened remediation configs for Nginx, Cloudflare Pages _headers, Vercel vercel.json, Apache .htaccess, HTML meta tags, and raw HTTP headers."}}]}</script>
 </head>
 <body data-tool-page="home">
   <header class="topbar">
@@ -42,7 +43,7 @@
       <span><strong>Zero-Upload Security Guarantee:</strong> Enforced by <code>default-src 'none'; connect-src 'none'</code>. Internal staging headers, cookies, and CSP reports never leave your browser tab.</span>
       <div class="btn-group">
         <a class="btn btn-sm" href="https://apify.com/devpulse_labs/domain-tls-dns-security-mcp" target="_blank" rel="sponsored noopener noreferrer">Batch Audit Domains via MCP →</a>
-        <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($49/$99) →</a>
+        <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($29/$59) →</a>
       </div>
     </div>
   </section>
@@ -366,6 +367,36 @@ https://example.com/security-policy</textarea>
       </div>
     </div>
   </section>
+  <aside class="dp-compare-strip" aria-label="Free Browser Security Studio vs Commercial DevSecOps Evidence Pack">
+    <div class="dp-compare-head">
+      <span class="dp-compare-kicker">Free Browser Grader vs. Automated DevSecOps &amp; GEO Evidence Packs</span>
+      <span class="dp-compare-anchor">One-time purchase · Zero recurring SaaS · All-Access Bundle $99 Solo / $149 Agency</span>
+    </div>
+    <div class="dp-compare-grid">
+      <div class="dp-compare-col">
+        <h3>Free Browser Studio ($0 · Right Here)</h3>
+        <p>Instant single-site CSP builder, A+–F HTTP header grader, and RFC 9116 <code>security.txt</code> / 14-bot <code>robots.txt</code> generator running 100% offline with <code>connect-src 'none'</code>.</p>
+      </div>
+      <div class="dp-compare-col dp-compare-col-pro">
+        <h3>DevSecOps &amp; Vendor KYB Pack ($29 Solo / $59 Team) &amp; AI GEO Kit ($29 / $59)</h3>
+        <p>Zero-dependency Python CLI auditing live TLS/SPF/DMARC/Headers + Dockerfiles + CISA KEV 4-Tier SLAs, printable white-label HTML→PDF SOC 2 evidence dossiers, and GitHub Actions PR gates.</p>
+      </div>
+    </div>
+    <div class="dp-compare-actions">
+      <a class="dp-compare-btn dp-compare-btn-primary" href="https://allengoldon.github.io/previews/devsecops-compliance-dossier.html" target="_blank" rel="noopener noreferrer">Preview Printable DevSecOps Dossier</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($29 / $59)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit" target="_blank" rel="sponsored noopener noreferrer">AI GEO Agency Kit ($29 / $59)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+    </div>
+    <div class="dp-compare-guides">
+      <strong>Interactive Sandboxes &amp; Security Playbooks:</strong>
+      <a href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; CISA KEV SLA Sandbox</a> ·
+      <a href="https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html" target="_blank" rel="noopener noreferrer">Local CSV Invoice Auditor Sandbox</a> ·
+      <a href="https://allengoldon.github.io/guides/cisa-kev-sbom-soc2-compliance-playbook.html" target="_blank" rel="noopener noreferrer">CISA KEV, SBOM &amp; SOC 2 Playbook</a> ·
+      <a href="https://allengoldon.github.io/guides/github-actions-sarif-openapi-dockerfile-pr-gate-guide.html" target="_blank" rel="noopener noreferrer">GitHub Actions SARIF PR Gate Guide</a> ·
+      <a href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks →</a>
+    </div>
+  </aside>
   <section aria-label="Automated Security, AI Readiness MCPs and Commercial Packs">
     <h2 class="section-heading">Automate Live Domain Audits, KEV Monitoring &amp; DevSecOps Evidence Packs</h2>
     <div class="grid-3">
@@ -404,23 +435,23 @@ https://example.com/security-policy</textarea>
       </article>
       <article class="cta-card">
         <div>
-          <span class="pill">B2B Security Kit · $49 / $99</span>
+          <span class="pill">B2B Security Kit · $29 / $59</span>
           <h3>DevSecOps &amp; Vendor KYB Evidence Pack</h3>
           <p>Zero-dependency Python CLI scanning dependencies, Dockerfiles, TLS, SPF/DMARC, and HTTP headers into white-label Security Evidence Dossiers + 40Q SOC 2 answer bank.</p>
         </div>
         <div class="btn-group">
-          <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">Get DevSecOps Pack ($49/$99) →</a>
+          <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">Get DevSecOps Pack ($29/$59) →</a>
           
         </div>
       </article>
       <article class="cta-card">
         <div>
-          <span class="pill">Agency Kit · $49 / $99</span>
+          <span class="pill">Agency Kit · $29 / $59</span>
           <h3>AI Search GEO/SEO Agency Delivery Kit</h3>
           <p>Zero-dependency AI Search Readiness CLI auditor (0-100 scoring), white-label HTML/PDF client deliverables, llms.txt &amp; 14-bot robots.txt patchers, and GitHub Actions monitor.</p>
         </div>
         <div class="btn-group">
-          <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit" target="_blank" rel="sponsored noopener noreferrer">Get AI GEO Agency Kit ($49/$99) →</a>
+          <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit" target="_blank" rel="sponsored noopener noreferrer">Get AI GEO Agency Kit ($29/$59) →</a>
           
         </div>
       </article>
@@ -539,7 +570,10 @@ https://example.com/security-policy</textarea>
       <div class="dp-wl-actions">
         <a class="dp-wl-btn dp-wl-btn-primary" href="https://allengoldon.github.io/previews/devsecops-compliance-dossier.html" target="_blank" rel="noopener noreferrer">Preview Live DevSecOps Dossier</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="noopener noreferrer">DevSecOps &amp; Vendor KYB Pack ($29 / $59)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; KEV Sandbox</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/cisa-kev-sbom-soc2-compliance-playbook.html" target="_blank" rel="noopener noreferrer">CISA KEV &amp; SOC 2 Playbook</a>
         <a class="dp-wl-btn" href="https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate" target="_blank" rel="noopener noreferrer">GitHub Marketplace PR Gate (Free)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="noopener noreferrer">All-Access Bundle ($99 / $149)</a>
       </div>
     </section>
@@ -551,8 +585,8 @@ https://example.com/security-policy</textarea>
       <div class="btn-group">
         <a href="privacy/">Zero-Upload Privacy</a>
         <a href="https://apify.com/devpulse_labs/domain-tls-dns-security-mcp" target="_blank" rel="sponsored noopener noreferrer">Domain TLS/DNS MCP</a>
-        <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Pack ($49/$99)</a>
-        <a href="https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit" target="_blank" rel="sponsored noopener noreferrer">AI GEO Kit ($49/$99)</a>
+        <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Pack ($29/$59)</a>
+        <a href="https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit" target="_blank" rel="sponsored noopener noreferrer">AI GEO Kit ($29/$59)</a>
         <a href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99/$149)</a>
       </div>
     </div>

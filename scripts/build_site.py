@@ -382,6 +382,39 @@ https://example.com/security-policy</textarea>
   </section>"""
 
 
+def render_result_compare_strip() -> str:
+    return """  <aside class="dp-compare-strip" aria-label="Free Browser Security Studio vs Commercial DevSecOps Evidence Pack">
+    <div class="dp-compare-head">
+      <span class="dp-compare-kicker">Free Browser Grader vs. Automated DevSecOps &amp; GEO Evidence Packs</span>
+      <span class="dp-compare-anchor">One-time purchase · Zero recurring SaaS · All-Access Bundle $99 Solo / $149 Agency</span>
+    </div>
+    <div class="dp-compare-grid">
+      <div class="dp-compare-col">
+        <h3>Free Browser Studio ($0 · Right Here)</h3>
+        <p>Instant single-site CSP builder, A+–F HTTP header grader, and RFC 9116 <code>security.txt</code> / 14-bot <code>robots.txt</code> generator running 100% offline with <code>connect-src 'none'</code>.</p>
+      </div>
+      <div class="dp-compare-col dp-compare-col-pro">
+        <h3>DevSecOps &amp; Vendor KYB Pack ($29 Solo / $59 Team) &amp; AI GEO Kit ($29 / $59)</h3>
+        <p>Zero-dependency Python CLI auditing live TLS/SPF/DMARC/Headers + Dockerfiles + CISA KEV 4-Tier SLAs, printable white-label HTML→PDF SOC 2 evidence dossiers, and GitHub Actions PR gates.</p>
+      </div>
+    </div>
+    <div class="dp-compare-actions">
+      <a class="dp-compare-btn dp-compare-btn-primary" href="https://allengoldon.github.io/previews/devsecops-compliance-dossier.html" target="_blank" rel="noopener noreferrer">Preview Printable DevSecOps Dossier</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($29 / $59)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit" target="_blank" rel="sponsored noopener noreferrer">AI GEO Agency Kit ($29 / $59)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+    </div>
+    <div class="dp-compare-guides">
+      <strong>Interactive Sandboxes &amp; Security Playbooks:</strong>
+      <a href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; CISA KEV SLA Sandbox</a> ·
+      <a href="https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html" target="_blank" rel="noopener noreferrer">Local CSV Invoice Auditor Sandbox</a> ·
+      <a href="https://allengoldon.github.io/guides/cisa-kev-sbom-soc2-compliance-playbook.html" target="_blank" rel="noopener noreferrer">CISA KEV, SBOM &amp; SOC 2 Playbook</a> ·
+      <a href="https://allengoldon.github.io/guides/github-actions-sarif-openapi-dockerfile-pr-gate-guide.html" target="_blank" rel="noopener noreferrer">GitHub Actions SARIF PR Gate Guide</a> ·
+      <a href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks →</a>
+    </div>
+  </aside>"""
+
+
 def render_ctas_section(products: list[dict[str, Any]]) -> str:
     cards: list[str] = []
     for item in products:
@@ -566,7 +599,10 @@ def render_shell(
       <div class="dp-wl-actions">
         <a class="dp-wl-btn dp-wl-btn-primary" href="https://allengoldon.github.io/previews/devsecops-compliance-dossier.html" target="_blank" rel="noopener noreferrer">Preview Live DevSecOps Dossier</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="noopener noreferrer">DevSecOps &amp; Vendor KYB Pack ($29 / $59)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; KEV Sandbox</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/cisa-kev-sbom-soc2-compliance-playbook.html" target="_blank" rel="noopener noreferrer">CISA KEV &amp; SOC 2 Playbook</a>
         <a class="dp-wl-btn" href="https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate" target="_blank" rel="noopener noreferrer">GitHub Marketplace PR Gate (Free)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="noopener noreferrer">All-Access Bundle ($99 / $149)</a>
       </div>
     </section>
@@ -578,8 +614,8 @@ def render_shell(
       <div class="btn-group">
         <a href="{html.escape(privacy_href)}">Zero-Upload Privacy</a>
         <a href="https://apify.com/devpulse_labs/domain-tls-dns-security-mcp" target="_blank" rel="sponsored noopener noreferrer">Domain TLS/DNS MCP</a>
-        <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Pack ($49/$99)</a>
-        <a href="https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit" target="_blank" rel="sponsored noopener noreferrer">AI GEO Kit ($49/$99)</a>
+        <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Pack ($29/$59)</a>
+        <a href="https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit" target="_blank" rel="sponsored noopener noreferrer">AI GEO Kit ($29/$59)</a>
         <a href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99/$149)</a>
       </div>
     </div>
@@ -603,11 +639,12 @@ def build_home_body(cfg: dict[str, Any]) -> str:
       <span><strong>Zero-Upload Security Guarantee:</strong> Enforced by <code>default-src 'none'; connect-src 'none'</code>. Internal staging headers, cookies, and CSP reports never leave your browser tab.</span>
       <div class="btn-group">
         <a class="btn btn-sm" href="https://apify.com/devpulse_labs/domain-tls-dns-security-mcp" target="_blank" rel="sponsored noopener noreferrer">Batch Audit Domains via MCP →</a>
-        <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($49/$99) →</a>
+        <a class="btn btn-primary btn-sm" href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($29/$59) →</a>
       </div>
     </div>
   </section>""",
             render_workbench_html("csp"),
+            render_result_compare_strip(),
             render_ctas_section(cfg["featured_products"]),
             render_security_matrix(),
             render_sister_sites_section(cfg["sister_sites"]),
@@ -623,6 +660,7 @@ def build_tool_page_body(cfg: dict[str, Any], tool: dict[str, Any]) -> str:
     <p>{html.escape(tool['intro'])}</p>
   </section>""",
             render_workbench_html(tool["default_tab"]),
+            render_result_compare_strip(),
             render_ctas_section(cfg["featured_products"]),
             render_security_matrix(),
         ]
@@ -652,7 +690,7 @@ def build_info_pages(cfg: dict[str, Any]) -> dict[str, dict[str, str]]:
     </article>
     <article class="card">
       <h2 class="pane-title">3. Cloud MCP &amp; Evidence Kits</h2>
-      <p class="muted-small">Scale from single-site browser checks to automated domain fleets via <a href="https://apify.com/devpulse_labs/domain-tls-dns-security-mcp" target="_blank" rel="sponsored noopener noreferrer">Domain TLS/DNS Security MCP</a>, <a href="https://apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">CISA KEV &amp; NVD Radar MCP</a>, and the <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($49/$99)</a>.</p>
+      <p class="muted-small">Scale from single-site browser checks to automated domain fleets via <a href="https://apify.com/devpulse_labs/domain-tls-dns-security-mcp" target="_blank" rel="sponsored noopener noreferrer">Domain TLS/DNS Security MCP</a>, <a href="https://apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">CISA KEV &amp; NVD Radar MCP</a>, and the <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">DevSecOps Evidence Pack ($29/$59)</a>.</p>
     </article>
   </section>""",
                     render_ctas_section(cfg["featured_products"]),
@@ -679,7 +717,7 @@ def build_info_pages(cfg: dict[str, Any]) -> dict[str, dict[str, str]]:
         },
         "contact": {
             "title": f"Contact & Commercial Security Packs — {site['name']}",
-            "description": "Report issues on GitHub, run automated Domain TLS/DNS & CISA KEV MCPs on Apify, or license DevSecOps Evidence Pack ($49/$99) and All-Access Bundle ($99/$149).",
+            "description": "Report issues on GitHub, run automated Domain TLS/DNS & CISA KEV MCPs on Apify, or license DevSecOps Evidence Pack ($29/$59) and All-Access Bundle ($99/$149).",
             "body": "\n".join(
                 [
                     """  <section class="hero">
@@ -693,8 +731,8 @@ def build_info_pages(cfg: dict[str, Any]) -> dict[str, dict[str, str]]:
       <li><strong>Domain TLS/DNS &amp; Security Headers MCP:</strong> <a href="https://apify.com/devpulse_labs/domain-tls-dns-security-mcp" target="_blank" rel="sponsored noopener noreferrer">apify.com/devpulse_labs/domain-tls-dns-security-mcp</a></li>
       <li><strong>AI Site Readiness &amp; llms.txt Audit MCP:</strong> <a href="https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp" target="_blank" rel="sponsored noopener noreferrer">apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp</a></li>
       <li><strong>CISA KEV &amp; NIST NVD Radar MCP:</strong> <a href="https://apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp" target="_blank" rel="sponsored noopener noreferrer">apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp</a></li>
-      <li><strong>DevSecOps &amp; Vendor KYB Evidence Pack ($49/$99):</strong> <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">Gumroad Storefront</a></li>
-      <li><strong>AI Search GEO/SEO Agency Delivery Kit ($49/$99):</strong> <a href="https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit" target="_blank" rel="sponsored noopener noreferrer">Gumroad Storefront</a></li>
+      <li><strong>DevSecOps &amp; Vendor KYB Evidence Pack ($29/$59):</strong> <a href="https://havsoul.gumroad.com/l/devsecops-evidence-pack" target="_blank" rel="sponsored noopener noreferrer">Gumroad Storefront</a></li>
+      <li><strong>AI Search GEO/SEO Agency Delivery Kit ($29/$59):</strong> <a href="https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit" target="_blank" rel="sponsored noopener noreferrer">Gumroad Storefront</a></li>
       <li><strong>DevPulse All-Access B2B &amp; MCP Bundle ($99/$149):</strong> <a href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">Complete 4-Kit + MCP Bundle</a></li>
     </ul>
   </section>""",
@@ -757,7 +795,7 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
     home_ld = [
         {
             "@context": "https://schema.org",
-            "@type": "WebApplication",
+            "@type": "SoftwareApplication",
             "name": site["name"],
             "url": home_canonical,
             "applicationCategory": "SecurityApplication",
@@ -765,7 +803,29 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
             "description": site["tagline"],
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
             "publisher": {"@type": "Organization", "name": site["author"]},
-        }
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Are pasted HTTP response headers or staging CSP policies sent to any backend server?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. DevPulse CSP & Security Headers Studio enforces default-src 'none'; connect-src 'none' so every header dump, cookie flag audit, and security.txt draft stays strictly in browser memory.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which server configurations can be exported from the A+ to F header grader?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "You can export hardened remediation configs for Nginx, Cloudflare Pages _headers, Vercel vercel.json, Apache .htaccess, HTML meta tags, and raw HTTP headers.",
+                    },
+                },
+            ],
+        },
     ]
     write_text(
         dist / "index.html",
@@ -795,7 +855,29 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
                 "operatingSystem": "Any",
                 "description": tool["description"],
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-            }
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": f"Does {tool['nav_label']} run offline without sending internal headers?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Browser-enforced Content-Security-Policy connect-src 'none' blocks outbound requests while grading headers and generating remediation configs locally.",
+                        },
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How can teams enforce HTTP security headers and Dockerfile checks automatically in GitHub PRs?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Use the free DevPulse AI-Ready PR Gate on GitHub Marketplace or the DevSecOps & Vendor KYB Evidence Pack ($29 Solo / $59 Team) for printable SOC 2 compliance dossiers.",
+                        },
+                    },
+                ],
+            },
         ]
         write_text(
             dist / "tools" / tool["slug"] / "index.html",
@@ -864,7 +946,10 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         ),
     )
 
-    sitemap_entries = "\n".join(f"  <url><loc>{html.escape(u)}</loc></url>" for u in sitemap_urls)
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    sitemap_entries = "\n".join(
+        f"  <url><loc>{html.escape(u)}</loc><lastmod>{today}</lastmod></url>" for u in sitemap_urls
+    )
     write_text(
         dist / "sitemap.xml",
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -881,6 +966,10 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         "User-agent: ChatGPT-User\nAllow: /\n\n"
         "User-agent: PerplexityBot\nAllow: /\n\n"
         "User-agent: Claude-SearchBot\nAllow: /\n\n"
+        "User-agent: Claude-Web\nAllow: /\n\n"
+        "User-agent: Google-Extended\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
         f"Sitemap: {base_url}/sitemap.xml\n"
     )
     write_text(dist / "robots.txt", robots_content)
@@ -892,13 +981,20 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         f"- [Interactive CSP Policy Builder & Risk Auditor]({base_url}/tools/csp-policy-builder/): Design CSP Level 3 directives visually, lint XSS/clickjacking risks, and export Nginx, Cloudflare Pages, Vercel, Apache, and HTML meta snippets.\n"
         f"- [HTTP Security Header Inspector & A+ to F Grader]({base_url}/tools/http-headers-grader/): Paste raw HTTP response headers for instant A+ to F grading and copy-ready server hardening configs.\n"
         f"- [RFC 9116 security.txt & AI-Crawler robots.txt Generator]({base_url}/tools/security-txt-ai-policy/): Build validated /.well-known/security.txt disclosures and 14-bot AI search vs training robots.txt policies.\n\n"
-        "## Automated DevPulse Cloud MCPs & B2B Security Packs\n\n"
+        "## Interactive Sandboxes, Playbooks & White-Label Previews\n\n"
+        "- [DevSecOps Dockerfile & CISA KEV 4-Tier SLA Sandbox](https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html): Zero-upload Dockerfile supply-chain linter with SARIF 2.1.0 export.\n"
+        "- [Local CSV & Invoice Auditor Sandbox](https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html): Zero-upload browser CSV duplicate and formula-injection auditor.\n"
+        "- [Live White-Label DevSecOps Compliance Dossier Preview](https://allengoldon.github.io/previews/devsecops-compliance-dossier.html): Interactive Print-to-PDF SOC 2 evidence deliverable.\n"
+        "- [CISA KEV, SBOM & SOC 2 Compliance Playbook](https://allengoldon.github.io/guides/cisa-kev-sbom-soc2-compliance-playbook.html): Technical vulnerability triage and SLA evidence guide.\n"
+        "- [GitHub Actions SARIF, OpenAPI & Dockerfile PR Gate Guide](https://allengoldon.github.io/guides/github-actions-sarif-openapi-dockerfile-pr-gate-guide.html): CI/CD gate implementation walkthrough.\n"
+        "- [DevPulse Technical Playbooks Directory (8 Guides)](https://allengoldon.github.io/guides/index.html): Complete index of DevSecOps, GEO, FinOps, MCP, and E-Invoice guides.\n\n"
+        "## Automated DevPulse Cloud MCPs (23 Live on Apify) & B2B Security Packs\n\n"
         "- [Domain TLS/SSL, DoH DNS & Security Headers Radar MCP](https://apify.com/devpulse_labs/domain-tls-dns-security-mcp): Live domain TLS, SPF/DMARC/CAA, and security header auditing via Apify Cloud MCP.\n"
         "- [AI Site Readiness (llms.txt) & SEO Auditor MCP](https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp): Automated /llms.txt, 14-bot AI robots.txt, sitemap, and Schema.org auditing.\n"
         "- [CISA KEV & NIST NVD CVE Radar MCP](https://apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp): Real-time CISA Known Exploited Vulnerabilities and NVD CVE priority intelligence.\n"
-        "- [DevSecOps & Vendor KYB Evidence Pack ($49/$99)](https://havsoul.gumroad.com/l/devsecops-evidence-pack): Zero-dependency security CLI, white-label Security Evidence Dossiers, and 40Q SOC 2 answer bank.\n"
-        "- [AI Search GEO/SEO Agency Delivery Kit ($49/$99)](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit): White-label AI search readiness CLI auditor, llms.txt & 14-bot robots.txt patchers.\n"
-        "- [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code for all 4 flagship B2B kits + Unified Audit Runner + All Apify MCP bridges.\n"
+        "- [DevSecOps & Vendor KYB Evidence Pack ($29 Solo / $59 Team)](https://havsoul.gumroad.com/l/devsecops-evidence-pack): Zero-dependency security CLI, white-label Security Evidence Dossiers, and 40Q SOC 2 answer bank.\n"
+        "- [AI Search GEO/SEO Agency Delivery Kit ($29 Solo / $59 Agency)](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit): White-label AI search readiness CLI auditor, llms.txt & 14-bot robots.txt patchers.\n"
+        "- [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code for flagship B2B kits + Unified Audit Runner + All-23 Apify MCP bridges.\n"
     )
     write_text(dist / "llms.txt", llms_content)
 

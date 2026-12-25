@@ -8,11 +8,20 @@
 - [HTTP Security Header Inspector & A+ to F Grader](https://allengoldon.github.io/csp-security-headers-studio/tools/http-headers-grader/): Paste raw HTTP response headers for instant A+ to F grading and copy-ready server hardening configs.
 - [RFC 9116 security.txt & AI-Crawler robots.txt Generator](https://allengoldon.github.io/csp-security-headers-studio/tools/security-txt-ai-policy/): Build validated /.well-known/security.txt disclosures and 14-bot AI search vs training robots.txt policies.
 
-## Automated DevPulse Cloud MCPs & B2B Security Packs
+## Interactive Sandboxes, Playbooks & White-Label Previews
+
+- [DevSecOps Dockerfile & CISA KEV 4-Tier SLA Sandbox](https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html): Zero-upload Dockerfile supply-chain linter with SARIF 2.1.0 export.
+- [Local CSV & Invoice Auditor Sandbox](https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html): Zero-upload browser CSV duplicate and formula-injection auditor.
+- [Live White-Label DevSecOps Compliance Dossier Preview](https://allengoldon.github.io/previews/devsecops-compliance-dossier.html): Interactive Print-to-PDF SOC 2 evidence deliverable.
+- [CISA KEV, SBOM & SOC 2 Compliance Playbook](https://allengoldon.github.io/guides/cisa-kev-sbom-soc2-compliance-playbook.html): Technical vulnerability triage and SLA evidence guide.
+- [GitHub Actions SARIF, OpenAPI & Dockerfile PR Gate Guide](https://allengoldon.github.io/guides/github-actions-sarif-openapi-dockerfile-pr-gate-guide.html): CI/CD gate implementation walkthrough.
+- [DevPulse Technical Playbooks Directory (8 Guides)](https://allengoldon.github.io/guides/index.html): Complete index of DevSecOps, GEO, FinOps, MCP, and E-Invoice guides.
+
+## Automated DevPulse Cloud MCPs (23 Live on Apify) & B2B Security Packs
 
 - [Domain TLS/SSL, DoH DNS & Security Headers Radar MCP](https://apify.com/devpulse_labs/domain-tls-dns-security-mcp): Live domain TLS, SPF/DMARC/CAA, and security header auditing via Apify Cloud MCP.
 - [AI Site Readiness (llms.txt) & SEO Auditor MCP](https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp): Automated /llms.txt, 14-bot AI robots.txt, sitemap, and Schema.org auditing.
 - [CISA KEV & NIST NVD CVE Radar MCP](https://apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp): Real-time CISA Known Exploited Vulnerabilities and NVD CVE priority intelligence.
-- [DevSecOps & Vendor KYB Evidence Pack ($49/$99)](https://havsoul.gumroad.com/l/devsecops-evidence-pack): Zero-dependency security CLI, white-label Security Evidence Dossiers, and 40Q SOC 2 answer bank.
-- [AI Search GEO/SEO Agency Delivery Kit ($49/$99)](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit): White-label AI search readiness CLI auditor, llms.txt & 14-bot robots.txt patchers.
-- [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code for all 4 flagship B2B kits + Unified Audit Runner + All Apify MCP bridges.
+- [DevSecOps & Vendor KYB Evidence Pack ($29 Solo / $59 Team)](https://havsoul.gumroad.com/l/devsecops-evidence-pack): Zero-dependency security CLI, white-label Security Evidence Dossiers, and 40Q SOC 2 answer bank.
+- [AI Search GEO/SEO Agency Delivery Kit ($29 Solo / $59 Agency)](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit): White-label AI search readiness CLI auditor, llms.txt & 14-bot robots.txt patchers.
+- [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code for flagship B2B kits + Unified Audit Runner + All-23 Apify MCP bridges.
